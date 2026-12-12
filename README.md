@@ -1,2 +1,2 @@
-# Trijuddha-Mahabir-Prasad-Raghubir-Ram-Secondary-School
+# Trijuddha-Secondary-School
 This is the official website of Trijuddha School
