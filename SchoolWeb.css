@@ -1,0 +1,465 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+   
+}
+
+img {
+    width: 900px;
+    margin: auto;
+    display: block;
+    margin-bottom: 50px;
+    transform: rotate(3deg);
+}
+h1 {
+   font-size: 300px;
+   text-align: center;
+   font-family: tahoma;
+   margin-bottom: 50px;
+
+}
+h2 {
+    font-size: 150px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 70px;
+ 
+}
+.button-container {
+    justify-content: center;
+    display: flex;
+    gap: 100px;
+}
+.admission-button {
+    color: rgba(0, 0, 0, 0.811);
+    font-size: 80px;
+    font-weight: bold;
+    background: rgb(255, 183, 0);
+    border-radius: 100px;
+    box-shadow: 0px 10px 50px 0px rgba(0, 0, 0, 0.311);
+    font-family: calibri;
+    padding-left: 20px;
+    height: 200px;
+    width: 900px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+   
+}
+.admission-button:hover {
+    /* background:  rgb(247, 182, 16); */
+    box-shadow: 0px 40px 200px 0px rgb(255, 153, 0);
+   transform: translateY(-15px);
+}
+
+.phone-icon {
+    color: rgb(181, 20, 20);
+}
+.contact-button {
+    color: white;
+    font-size: 90px;
+    background: none;
+    border-radius: 100px;
+    box-shadow: 0px 10px 50px 0px rgba(0, 0, 0, 0.311);
+    font-family: calibri;
+    padding-left: 20px;
+    height: 200px;
+    width: 800px;
+    cursor: pointer;
+    border: 8px solid white;
+    transition: transform 0.3s ease;
+       
+
+}
+.contact-button:hover {
+    background: rgba(0, 0, 0, 0.142);
+    box-shadow: 0px 10px 50px 0px rgba(0, 0, 0, 0.415);
+    transform: translateY(-15px);
+}
+.header-section {
+    background: linear-gradient(to right, #0f2027, #00b3ef, #2c5364);
+    color: white;
+    padding-bottom: 150px;
+    padding-top: 100px;
+}
+ .up-mid {
+  
+    text-align: center;
+    font-family: calibri;
+    background-color: #0f2027;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    
+    
+li {
+    list-style: none;
+    display: inline-block; 
+   
+}
+li a{
+    font-size: 100px;
+    margin-right: 100px;
+    color: aliceblue;
+    text-decoration: none;
+    position: relative;
+}
+li a {
+    text-decoration: none;
+    position: relative;
+}
+
+li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 10px;
+    background-color: #00C2FF;
+    left: 0;
+    bottom: -30px;
+    transition: width 0.5s ease; /*ease means starts slowly, speeds up, then slows down*/
+}
+
+li a:hover::after {
+    width: 100%;
+}
+/* li a:hover {  This is only for underline not used for underline animation. If you want to animated the underline so use above methods (:after then hover :after)
+    text-decoration: underline;
+    text-decoration-color: #00C2FF;
+
+} */
+
+ }
+
+.login-button {
+    height: 170px;
+    width: 700px;
+    font-weight: bold;
+    font-size: 70px;
+    background: linear-gradient(to right, #0662b4, #0d83c8, #328bda);
+   color: beige;
+    border-radius: 90px;
+    margin-left: 0px;
+    border: none;
+}
+.signup-button {
+    height: 170px;
+    width: 700px;
+    font-weight: bold;
+    font-size: 70px;
+    background: linear-gradient(to right, #0662b4, #0d83c8, #328bda);
+    color: beige;
+    border-radius: 100px;
+    margin-left: 100px;
+    border: none;
+
+}
+.login-button,
+.signup-button {
+    position: relative;
+    overflow: visible;
+}
+
+/* Underline */
+.login-button::after,
+.signup-button::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 10px;
+    background-color: #00C2FF;
+    left: 0;
+    bottom: -30px;
+    transition: width 0.5s ease;
+}
+
+/* Hover animation */
+.login-button:hover::after,
+.signup-button:hover::after {
+    width: 100%;
+}
+.notice {
+    background-color: #1c3946;
+    padding-top: 200px;
+    padding-bottom: 200px;
+}
+.notice-heading {
+   text-align: left;
+   margin-left: 600px;
+   font-family:Arial, Helvetica, sans-serif;
+   font-size: 150px;
+   color: #37bfec;
+   position: relative;
+}
+.notice-heading::after {
+    content: '';
+    background-color: lightblue;
+    height: 15px;
+    width: 500px;
+    position: absolute;
+    bottom: -60px;
+    left: 0; 
+}
+
+.notice-box {
+    font-size: 100px;
+    border-radius: 50px;
+    box-shadow: 8px 12px 25px rgba(0, 0, 0, 0.35);
+    font-family: verdana;
+    font-weight: bold;
+    color: rgba(240, 248, 255, 0.768);
+    border: 10px solid whitesmoke;
+    padding: 50px;
+    display: block;
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 160px;  
+}
+.gap1 {
+    background-color: #0f2027;
+    height: 100px;
+}
+
+.about {
+    background-color: #1c3946;
+    padding-top: 200px;
+    padding-bottom: 200px;
+    
+
+}
+.about-trijuddha {
+   text-align: left;
+   margin-left: 600px;
+   font-family:Arial, Helvetica, sans-serif;
+   font-size: 150px;
+   color: #37bfec;
+   position: relative;
+}
+.about-trijuddha::after {
+    content: '';
+    background-color: lightblue;
+    height: 15px;
+    width: 500px;
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+}
+.about-details {
+    font-size: 80px;
+    text-align: justify;
+    padding-left:600px ;
+    padding-right: 600px;
+    color: rgba(245, 245, 245, 0.749);
+    font-family: arial;
+    margin-top: 160px;
+    
+}
+
+.gap2 {
+    background-color: #0f2027;
+    height: 100px;
+}
+.academic {
+    background-color: #1c3946;
+     padding-top: 200px;
+    padding-bottom: 200px;
+}
+.academic-heading {
+   text-align: left;
+   margin-left: 600px;
+   font-family:Arial, Helvetica, sans-serif;
+   font-size: 150px;
+   color: #37bfec;
+   position: relative;
+}
+.academic-heading::after {
+    content: '';
+    background-color: lightblue;
+    height: 15px;
+    width: 500px;
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+}
+.academic-box{
+    border: 10px solid whitesmoke;
+    border-radius: 100px ;
+    box-shadow: 0 10px 80px rgba(0, 0, 0, 0.525);
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 160px;
+    padding-left: 100px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.academic-subtitle{
+    font-size: 90px;
+    text-align: justify;
+   color: #7eddfcde;
+    font-family: arial;
+    margin-left:50px ; 
+}
+
+.academic-points {
+    font-size: 80px;
+    text-align: justify;
+    color: rgba(245, 245, 245, 0.749);
+    font-family: arial;
+    margin-top: 100px ;
+    margin-left: 100px;
+}
+.academic-points li {
+    margin-bottom: 50px;
+}
+.gap3 {
+    background-color: #0f2027;
+    height: 100px;
+}
+.facilities {
+    background-color: #1c3946;
+    padding-top: 200px;
+    padding-bottom: 200px;
+
+}
+.facility-heading {
+    text-align: left;
+   margin-left: 600px;
+   font-family:Arial, Helvetica, sans-serif;
+   font-size: 150px;
+   color: #37bfec;
+   position: relative;
+}
+.facility-heading::after {
+    content: '';
+    background-color: lightblue;
+    height: 15px;
+    width: 500px;
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+}
+.facility-box {
+    border: 10px solid whitesmoke;
+    border-radius: 100px ;
+    box-shadow: 0 10px 80px rgba(0, 0, 0, 0.525);
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 160px;
+    padding-left: 150px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.facilities-points {
+    font-size: 80px;
+    text-align: justify;
+    color: rgba(245, 245, 245, 0.749);
+    font-family: arial;
+   
+}
+.facilities-points li{
+    margin: 50px;
+}
+
+.gap4 {
+    background-color: #0f2027;
+    height: 100px;
+}
+.contact {
+        background-color: #1c3946;
+    padding-top: 200px;
+    padding-bottom: 200px;
+}
+.contact-heading {
+   text-align: left;
+   margin-left: 600px;
+   font-family:Arial, Helvetica, sans-serif;
+   font-size: 150px;
+   color: #37bfec;
+   position: relative;
+}
+.contact-heading::after {
+    content: '';
+    background-color: lightblue;
+    height: 15px;
+    width: 500px;
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+}
+.contact-box {
+    border: 10px solid whitesmoke;
+    border-radius: 100px ;
+    box-shadow: 0 10px 80px rgba(0, 0, 0, 0.525);
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 160px;
+    padding-left: 150px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #304f5c;
+    border:  none;
+}
+.contact-point {
+    font-size: 80px;
+    text-align: justify;
+    color: rgba(245, 245, 245, 0.749);
+    font-family: arial;
+    margin: 80px;
+}
+.contact-point a {
+    color: rgb(84, 212, 255);
+}
+.gap5 {
+    background-color: #0f2027;
+    height: 100px;
+}
+.school-map {
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+
+}
+
+.school-map iframe {
+     display: block;
+  width: 100%;
+  height: 1500px;
+  border: 0;
+
+}
+@media (max-width: 768px) {
+    .school-map iframe {
+        height: 300px;
+    }
+}
+.footer {
+    background-color: #173542;
+    height: 350px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 70px;
+    color: rgba(245, 245, 245, 0.895);
+    font-family: calibri;
+    padding-top: 80px ;
+    
+
+}
+.tri-footer {
+    color: hsl(195, 100%, 69%);
+}
+.rights {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding-top: 30px;
+    margin-bottom: 60px;
+    
+    margin: none;
+}
+
