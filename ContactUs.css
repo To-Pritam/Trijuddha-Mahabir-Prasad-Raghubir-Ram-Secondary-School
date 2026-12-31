@@ -1,0 +1,45 @@
+.contact-page {
+    background: #0f2027;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.contact-page h1 {
+    text-align: center;
+    color: #37bfec;
+}
+
+.contact-page form {
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #184960;
+    border-radius: 10px;
+}
+
+.contact-page label {
+    display: block;
+    margin-top: 15px;
+}
+
+.contact-page input,
+.contact-page textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact-page button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #1e92b8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

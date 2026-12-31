@@ -1,0 +1,9 @@
+img {
+
+    width: fit-content;
+    height: 3000px;
+    object-fit: cover;
+    display: block;
+
+
+}

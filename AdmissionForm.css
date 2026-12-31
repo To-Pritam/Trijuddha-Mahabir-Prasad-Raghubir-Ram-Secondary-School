@@ -1,0 +1,235 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f5fa;
+    color: #333;
+}
+
+
+/* Header */
+
+.header {
+    background-color: #073b75;
+    color: white;
+    padding: 20px;
+}
+
+.school-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.school-info img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.school-info h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.school-info p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* Main Container */
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+
+/* Form Heading */
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-heading h2 {
+    color: #073b75;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.form-heading p {
+    color: #666;
+}
+
+
+/* Fieldset */
+
+fieldset {
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+legend {
+    color: #073b75;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+
+/* Form Grid */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+/* Input Fields */
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+    background-color: white;
+}
+
+input:focus,
+select:focus {
+    border-color: #073b75;
+    box-shadow: 0 0 5px rgba(7,59,117,0.2);
+}
+
+
+/* Declaration */
+
+.declaration {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.declaration input {
+    width: auto;
+    margin-top: 3px;
+}
+
+.declaration label {
+    font-size: 14px;
+}
+
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.submit-btn {
+    background-color: #073b75;
+    color: white;
+}
+
+.submit-btn:hover {
+    background-color: #05294f;
+}
+
+.reset-btn {
+    background-color: #e4e7ec;
+    color: #333;
+}
+
+.reset-btn:hover {
+    background-color: #cbd0d8;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #073b75;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+
+    .school-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .school-info h1 {
+        font-size: 19px;
+    }
+
+    .container {
+        margin: 20px 10px;
+        padding: 20px 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}

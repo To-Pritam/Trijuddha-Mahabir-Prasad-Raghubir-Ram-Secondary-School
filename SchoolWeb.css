@@ -1,465 +1,659 @@
-*{
+/* =========================================
+   GENERAL CSS
+========================================= */
+
+* {
     margin: 0;
     padding: 0;
-    text-decoration: none;
     box-sizing: border-box;
+    text-decoration: none;
     scroll-behavior: smooth;
-   
 }
 
-img {
-    width: 900px;
-    margin: auto;
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   MAIN HOME PAGE
+========================================= */
+
+.home-page {
+    background-color: #0f2027;
+    overflow-x: hidden;
+}
+
+
+/* HEADER SECTION */
+
+.home-page .header-section {
+    background: linear-gradient(to right, #0f2027, #00b3ef, #2c5364);
+    color: white;
+    text-align: center;
+    padding: 30px 15px 35px;  /* top left/right bottom; */
+}
+
+.home-page .header-section img {
+    width: 250px;
+    height: auto;
     display: block;
-    margin-bottom: 50px;
+    margin: 0 auto 40px;
     transform: rotate(3deg);
 }
-h1 {
-   font-size: 300px;
-   text-align: center;
-   font-family: tahoma;
-   margin-bottom: 50px;
 
-}
-h2 {
-    font-size: 150px;
-    text-align: center;
-    font-family: 'Times New Roman', Times, serif;
-    margin-bottom: 70px;
- 
-}
-.button-container {
-    justify-content: center;
-    display: flex;
-    gap: 100px;
-}
-.admission-button {
-    color: rgba(0, 0, 0, 0.811);
+.home-page .header-section h1 {
     font-size: 80px;
+    font-family: Tahoma, sans-serif;
+    margin-bottom: 25px;
+}
+
+.home-page .header-section h2 {
+    font-size: 32px;
+    font-family: 'Times New Roman', serif;
+    margin-bottom: 45px;
+}
+
+
+/* HEADER BUTTONS */
+
+.home-page .button-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.home-page .admission-button {
+    color: rgba(0, 0, 0, 0.85);
+    font-size: 22px;
     font-weight: bold;
     background: rgb(255, 183, 0);
     border-radius: 100px;
-    box-shadow: 0px 10px 50px 0px rgba(0, 0, 0, 0.311);
-    font-family: calibri;
-    padding-left: 20px;
-    height: 200px;
-    width: 900px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+    padding: 18px 35px;
     cursor: pointer;
     border: none;
-    transition: all 0.3s ease;
-   
-}
-.admission-button:hover {
-    /* background:  rgb(247, 182, 16); */
-    box-shadow: 0px 40px 200px 0px rgb(255, 153, 0);
-   transform: translateY(-15px);
+    transition: 0.3s;
 }
 
-.phone-icon {
-    color: rgb(181, 20, 20);
+.home-page .admission-button:hover {
+    box-shadow: 0 15px 50px rgb(255, 153, 0);
+    transform: translateY(-8px);
 }
-.contact-button {
+
+.home-page .contact-button {
     color: white;
-    font-size: 90px;
+    font-size: 22px;
     background: none;
     border-radius: 100px;
-    box-shadow: 0px 10px 50px 0px rgba(0, 0, 0, 0.311);
-    font-family: calibri;
-    padding-left: 20px;
-    height: 200px;
-    width: 800px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+    padding: 18px 35px;
     cursor: pointer;
-    border: 8px solid white;
-    transition: transform 0.3s ease;
-       
+    border: 2px solid white;
+    transition: 0.3s;
+}
 
+.home-page .contact-button:hover {
+    background: rgba(0, 0, 0, 0.15);
+    transform: translateY(-8px);
 }
-.contact-button:hover {
-    background: rgba(0, 0, 0, 0.142);
-    box-shadow: 0px 10px 50px 0px rgba(0, 0, 0, 0.415);
-    transform: translateY(-15px);
-}
-.header-section {
-    background: linear-gradient(to right, #0f2027, #00b3ef, #2c5364);
-    color: white;
-    padding-bottom: 150px;
-    padding-top: 100px;
-}
- .up-mid {
-  
+
+
+/* NAVIGATION BAR */
+
+.home-page .up-mid {
     text-align: center;
-    font-family: calibri;
+    font-family: Calibri, sans-serif;
     background-color: #0f2027;
-    padding-top: 50px;
-    padding-bottom: 50px;
-    
-    
-li {
+    padding: 15px 10px;
+}
+
+.home-page .up-mid ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
     list-style: none;
-    display: inline-block; 
-   
 }
-li a{
-    font-size: 100px;
-    margin-right: 100px;
+
+.home-page .up-mid li a {
+    font-size: 22px;
     color: aliceblue;
-    text-decoration: none;
-    position: relative;
-}
-li a {
-    text-decoration: none;
     position: relative;
 }
 
-li a::after {
+.home-page .up-mid li a::after {
     content: '';
     position: absolute;
     width: 0;
-    height: 10px;
+    height: 3px;
     background-color: #00C2FF;
     left: 0;
-    bottom: -30px;
-    transition: width 0.5s ease; /*ease means starts slowly, speeds up, then slows down*/
+    bottom: -10px;
+    transition: width 0.5s ease;
 }
 
-li a:hover::after {
+.home-page .up-mid li a:hover::after {
     width: 100%;
 }
-/* li a:hover {  This is only for underline not used for underline animation. If you want to animated the underline so use above methods (:after then hover :after)
-    text-decoration: underline;
-    text-decoration-color: #00C2FF;
 
-} */
 
- }
-
-.login-button {
-    height: 170px;
-    width: 700px;
-    font-weight: bold;
-    font-size: 70px;
-    background: linear-gradient(to right, #0662b4, #0d83c8, #328bda);
-   color: beige;
-    border-radius: 90px;
-    margin-left: 0px;
-    border: none;
-}
-.signup-button {
-    height: 170px;
-    width: 700px;
-    font-weight: bold;
-    font-size: 70px;
-    background: linear-gradient(to right, #0662b4, #0d83c8, #328bda);
-    color: beige;
-    border-radius: 100px;
-    margin-left: 100px;
-    border: none;
-
-}
+/* LOGIN AND SIGNUP BUTTONS */
 .login-button,
 .signup-button {
     position: relative;
     overflow: visible;
 }
 
-/* Underline */
-.login-button::after,
-.signup-button::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 10px;
-    background-color: #00C2FF;
-    left: 0;
-    bottom: -30px;
-    transition: width 0.5s ease;
-}
-
-/* Hover animation */
-.login-button:hover::after,
-.signup-button:hover::after {
-    width: 100%;
-}
-.notice {
-    background-color: #1c3946;
-    padding-top: 200px;
-    padding-bottom: 200px;
-}
-.notice-heading {
-   text-align: left;
-   margin-left: 600px;
-   font-family:Arial, Helvetica, sans-serif;
-   font-size: 150px;
-   color: #37bfec;
-   position: relative;
-}
-.notice-heading::after {
-    content: '';
-    background-color: lightblue;
-    height: 15px;
-    width: 500px;
-    position: absolute;
-    bottom: -60px;
-    left: 0; 
-}
-
-.notice-box {
-    font-size: 100px;
-    border-radius: 50px;
-    box-shadow: 8px 12px 25px rgba(0, 0, 0, 0.35);
-    font-family: verdana;
+.home-page .login-button,
+.home-page .signup-button {
+    padding: 10px 25px;
     font-weight: bold;
-    color: rgba(240, 248, 255, 0.768);
-    border: 10px solid whitesmoke;
-    padding: 50px;
-    display: block;
-    text-align: center;
-    width: 80%;
-    margin: 0 auto;
-    margin-top: 160px;  
-}
-.gap1 {
-    background-color: #0f2027;
-    height: 100px;
+    font-size: 18px;
+    background: linear-gradient(to right, #0662b4, #0d83c8, #328bda);
+    color: beige;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-.about {
+
+.home-page .login-button:hover,
+.home-page .signup-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px #00b3ef;
+}
+
+
+/* NOTICE BOARD */
+
+.home-page .notice {
     background-color: #1c3946;
-    padding-top: 200px;
-    padding-bottom: 200px;
-    
-
-}
-.about-trijuddha {
-   text-align: left;
-   margin-left: 600px;
-   font-family:Arial, Helvetica, sans-serif;
-   font-size: 150px;
-   color: #37bfec;
-   position: relative;
-}
-.about-trijuddha::after {
-    content: '';
-    background-color: lightblue;
-    height: 15px;
-    width: 500px;
-    position: absolute;
-    bottom: -60px;
-    left: 0;
-}
-.about-details {
-    font-size: 80px;
-    text-align: justify;
-    padding-left:600px ;
-    padding-right: 600px;
-    color: rgba(245, 245, 245, 0.749);
-    font-family: arial;
-    margin-top: 160px;
-    
+    padding: 60px 20px;
 }
 
-.gap2 {
-    background-color: #0f2027;
-    height: 100px;
-}
-.academic {
-    background-color: #1c3946;
-     padding-top: 200px;
-    padding-bottom: 200px;
-}
-.academic-heading {
-   text-align: left;
-   margin-left: 600px;
-   font-family:Arial, Helvetica, sans-serif;
-   font-size: 150px;
-   color: #37bfec;
-   position: relative;
-}
-.academic-heading::after {
-    content: '';
-    background-color: lightblue;
-    height: 15px;
-    width: 500px;
-    position: absolute;
-    bottom: -60px;
-    left: 0;
-}
-.academic-box{
-    border: 10px solid whitesmoke;
-    border-radius: 100px ;
-    box-shadow: 0 10px 80px rgba(0, 0, 0, 0.525);
-    display: block;
-    width: 80%;
-    margin: 0 auto;
-    margin-top: 160px;
-    padding-left: 100px;
-    padding-top: 100px;
-    padding-bottom: 100px;
-}
-.academic-subtitle{
-    font-size: 90px;
-    text-align: justify;
-   color: #7eddfcde;
-    font-family: arial;
-    margin-left:50px ; 
-}
-
-.academic-points {
-    font-size: 80px;
-    text-align: justify;
-    color: rgba(245, 245, 245, 0.749);
-    font-family: arial;
-    margin-top: 100px ;
-    margin-left: 100px;
-}
-.academic-points li {
-    margin-bottom: 50px;
-}
-.gap3 {
-    background-color: #0f2027;
-    height: 100px;
-}
-.facilities {
-    background-color: #1c3946;
-    padding-top: 200px;
-    padding-bottom: 200px;
-
-}
-.facility-heading {
+.home-page .notice-heading {
     text-align: left;
-   margin-left: 600px;
-   font-family:Arial, Helvetica, sans-serif;
-   font-size: 150px;
-   color: #37bfec;
-   position: relative;
-}
-.facility-heading::after {
-    content: '';
-    background-color: lightblue;
-    height: 15px;
-    width: 500px;
-    position: absolute;
-    bottom: -60px;
-    left: 0;
-}
-.facility-box {
-    border: 10px solid whitesmoke;
-    border-radius: 100px ;
-    box-shadow: 0 10px 80px rgba(0, 0, 0, 0.525);
-    display: block;
-    width: 80%;
-    margin: 0 auto;
-    margin-top: 160px;
-    padding-left: 150px;
-    padding-top: 100px;
-    padding-bottom: 100px;
-}
-.facilities-points {
-    font-size: 80px;
-    text-align: justify;
-    color: rgba(245, 245, 245, 0.749);
-    font-family: arial;
-   
-}
-.facilities-points li{
-    margin: 50px;
+    margin-left: 8%;
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    color: #37bfec;
+    position: relative;
+    margin-bottom: 70px;
 }
 
-.gap4 {
-    background-color: #0f2027;
-    height: 100px;
-}
-.contact {
-        background-color: #1c3946;
-    padding-top: 200px;
-    padding-bottom: 200px;
-}
-.contact-heading {
-   text-align: left;
-   margin-left: 600px;
-   font-family:Arial, Helvetica, sans-serif;
-   font-size: 150px;
-   color: #37bfec;
-   position: relative;
-}
-.contact-heading::after {
+.home-page .notice-heading::after {
     content: '';
     background-color: lightblue;
-    height: 15px;
-    width: 500px;
+    height: 4px;
+    width: 140px;
     position: absolute;
-    bottom: -60px;
+    bottom: -18px;
     left: 0;
 }
-.contact-box {
-    border: 10px solid whitesmoke;
-    border-radius: 100px ;
-    box-shadow: 0 10px 80px rgba(0, 0, 0, 0.525);
-    display: block;
-    width: 80%;
+
+.home-page .notice-box {
+    font-size: 22px;
+    border-radius: 20px;
+    box-shadow: 8px 12px 25px rgba(0, 0, 0, 0.35);
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    color: rgba(240, 248, 255, 0.85);
+    border: 2px solid whitesmoke;
+    padding: 35px;
+    text-align: center;
+    width: 85%;
     margin: 0 auto;
-    margin-top: 160px;
-    padding-left: 150px;
-    padding-top: 100px;
-    padding-bottom: 100px;
-    background-color: #304f5c;
-    border:  none;
 }
-.contact-point {
-    font-size: 80px;
+
+
+/* SECTION GAPS */
+
+.home-page .gap1,
+.home-page .gap2,
+.home-page .gap3,
+.home-page .gap4,
+.home-page .gap5 {
+    background-color: #0f2027;
+    height: 50px;
+}
+
+
+/* ABOUT SECTION */
+
+.home-page .about {
+    background-color: #1c3946;
+    padding: 60px 0;
+}
+
+.home-page .about-trijuddha,
+.home-page .academic-heading,
+.home-page .facility-heading,
+.home-page .contact-heading {
+    text-align: left;
+    margin-left: 8%;
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    color: #37bfec;
+    position: relative;
+    margin-bottom: 70px;
+}
+
+.home-page .about-trijuddha::after,
+.home-page .academic-heading::after,
+.home-page .facility-heading::after,
+.home-page .contact-heading::after {
+    content: '';
+    background-color: lightblue;
+    height: 4px;
+    width: 140px;
+    position: absolute;
+    bottom: -18px;
+    left: 0;
+}
+
+.home-page .about-details {
+    font-size: 19px;
     text-align: justify;
-    color: rgba(245, 245, 245, 0.749);
-    font-family: arial;
-    margin: 80px;
+    padding: 0 8%;
+    color: rgba(245, 245, 245, 0.85);
+    font-family: Arial, sans-serif;
 }
-.contact-point a {
+
+
+/* ACADEMIC PROGRAMS */
+
+.home-page .academic {
+    background-color: #1c3946;
+    padding: 60px 0;
+}
+
+.home-page .academic-box {
+    border: 2px solid whitesmoke;
+    border-radius: 25px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.4);
+    width: 85%;
+    margin: 0 auto;
+    padding: 45px;
+}
+
+.home-page .academic-subtitle {
+    font-size: 21px;
+    text-align: justify;
+    color: #7eddfc;
+    font-family: Arial, sans-serif;
+}
+
+.home-page .academic-points {
+    font-size: 19px;
+    color: rgba(245, 245, 245, 0.85);
+    font-family: Arial, sans-serif;
+    margin: 35px 0 0 35px;
+}
+
+.home-page .academic-points li {
+    margin-bottom: 20px;
+}
+
+
+/* SCHOOL FACILITIES */
+
+.home-page .facilities {
+    background-color: #1c3946;
+    padding: 60px 0;
+}
+
+.home-page .facility-box {
+    border: 2px solid whitesmoke;
+    border-radius: 25px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.4);
+    width: 85%;
+    margin: 0 auto;
+    padding: 45px;
+}
+
+.home-page .facilities-points {
+    font-size: 19px;
+    color: rgba(245, 245, 245, 0.85);
+    font-family: Arial, sans-serif;
+    margin-left: 35px;
+}
+
+.home-page .facilities-points li {
+    margin-bottom: 20px;
+}
+
+
+/* CONTACT SECTION */
+
+.home-page .contact {
+    background-color: #1c3946;
+    padding: 60px 0;
+}
+
+.home-page .contact-box {
+    border-radius: 25px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.4);
+    width: 85%;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #304f5c;
+}
+
+.home-page .contact-point {
+    font-size: 20px;
+    color: rgba(245, 245, 245, 0.85);
+    font-family: Arial, sans-serif;
+    margin: 25px;
+}
+
+.home-page .contact-point a {
     color: rgb(84, 212, 255);
 }
-.gap5 {
-    background-color: #0f2027;
-    height: 100px;
-}
-.school-map {
-    margin-bottom: 0px;
-    padding-bottom: 0px;
 
+
+/* GOOGLE MAP */
+
+.home-page .school-map iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: 0;
+    border-radius: 15px;
 }
 
-.school-map iframe {
-     display: block;
-  width: 100%;
-  height: 1500px;
-  border: 0;
 
-}
-@media (max-width: 768px) {
-    .school-map iframe {
-        height: 300px;
-    }
-}
-.footer {
+/* FOOTER */
+
+.home-page .footer {
     background-color: #173542;
-    height: 350px;
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    display: flex;
-    font-size: 70px;
-    color: rgba(245, 245, 245, 0.895);
-    font-family: calibri;
-    padding-top: 80px ;
-    
-
+    text-align: center;
+    font-size: 15px;
+    color: rgba(245, 245, 245, 0.9);
+    font-family: Calibri, sans-serif;
+    padding: 12px 20px;
 }
-.tri-footer {
+
+.home-page .tri-footer {
     color: hsl(195, 100%, 69%);
 }
-.rights {
-    align-items: center;
-    justify-content: center;
-    display: flex;
-    padding-top: 30px;
-    margin-bottom: 60px;
-    
-    margin: none;
+
+.home-page .rights {
+    padding-top: 5px;
 }
 
+
+/* =========================================
+   ADMISSION FORM PAGE
+========================================= */
+
+.admission-page {
+    background-color: #f2f5fa;
+    color: #333;
+}
+
+.admission-page .header {
+    background-color: #073b75;
+    color: white;
+    padding: 20px;
+}
+
+.admission-page .school-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.admission-page .school-info img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.admission-page .school-info h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.admission-page .school-info p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.admission-page .admission-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.admission-page .form-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.admission-page .form-heading h2 {
+    color: #073b75;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.admission-page .form-heading p {
+    color: #666;
+    font-size: 15px;
+}
+
+.admission-page fieldset {
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.admission-page legend {
+    color: #073b75;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.admission-page .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.admission-page .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.admission-page .form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.admission-page input,
+.admission-page select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+    background-color: white;
+}
+
+.admission-page input:focus,
+.admission-page select:focus {
+    border-color: #073b75;
+    box-shadow: 0 0 5px rgba(7,59,117,0.2);
+}
+
+.admission-page .declaration {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.admission-page .declaration input {
+    width: auto;
+    margin-top: 3px;
+}
+
+.admission-page .declaration label {
+    font-size: 14px;
+}
+
+.admission-page .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.admission-page button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.admission-page .submit-btn {
+    background-color: #073b75;
+    color: white;
+}
+
+.admission-page .submit-btn:hover {
+    background-color: #05294f;
+}
+
+.admission-page .reset-btn {
+    background-color: #e4e7ec;
+    color: #333;
+}
+
+.admission-page footer {
+    background-color: #073b75;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .home-page .header-section h1 {
+        font-size: 35px;
+    }
+
+    .home-page .header-section h2 {
+        font-size: 23px;
+    }
+
+    .home-page .button-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home-page .up-mid ul {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .home-page .notice-heading,
+    .home-page .about-trijuddha,
+    .home-page .academic-heading,
+    .home-page .facility-heading,
+    .home-page .contact-heading {
+        font-size: 27px;
+        margin-left: 5%;
+    }
+
+    .home-page .notice-box {
+        width: 90%;
+        font-size: 17px;
+        padding: 20px;
+    }
+
+    .home-page .about-details {
+        font-size: 16px;
+        padding: 0 6%;
+    }
+
+    .home-page .academic-box,
+    .home-page .facility-box,
+    .home-page .contact-box {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .home-page .academic-subtitle,
+    .home-page .academic-points,
+    .home-page .facilities-points,
+    .home-page .contact-point {
+        font-size: 16px;
+    }
+
+    .home-page .school-map iframe {
+        height: 300px;
+    }
+
+    .home-page .footer {
+        font-size: 15px;
+    }
+
+
+    /* Admission Form Mobile */
+
+    .admission-page .school-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .admission-page .school-info h1 {
+        font-size: 19px;
+    }
+
+    .admission-page .admission-container {
+        width: 95%;
+        padding: 20px 15px;
+        margin: 20px auto;
+    }
+
+    .admission-page .form-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .admission-page .buttons {
+        flex-direction: column;
+    }
+
+    .admission-page button {
+        width: 100%;
+    }
+
+}
