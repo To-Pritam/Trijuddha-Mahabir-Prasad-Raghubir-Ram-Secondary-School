@@ -1,0 +1,78 @@
+
+/* MAIN PAGE */
+.teachers-page {
+    background: #EAF3F8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    color: #184960;
+}
+
+
+/* HEADING */
+.teachers-page h1 {
+    text-align: center;
+    color: #075985;
+    font-size: 32px;
+    margin-top: 50px;
+}
+
+
+/* COMING SOON BOX */
+.coming-soon {
+    width: 90%;
+    max-width: 550px;
+
+    margin: 100px auto;
+    padding: 40px 25px;
+
+    background: white;
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(7, 89, 133, 0.12);
+    box-sizing: border-box;
+}
+
+
+/* COMING SOON HEADING */
+.coming-soon h2 {
+    color: #087EAD;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPTION */
+.coming-soon p {
+    color: #526B7A;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    .teachers-page h1 {
+        font-size: 26px;
+        margin-top: 35px;
+    }
+
+    .coming-soon {
+        width: 92%;
+        margin: 65px auto;
+        padding: 30px 20px;
+    }
+
+    .coming-soon h2 {
+        font-size: 24px;
+    }
+
+    .coming-soon p {
+        font-size: 14px;
+    }
+
+}

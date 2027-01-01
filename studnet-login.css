@@ -1,78 +1,89 @@
+
+/* MAIN PAGE */
 .student-login {
     background-color: #0f2027;
     font-family: Arial, sans-serif;
     color: white;
+
+    margin: 0;
+    padding: 15px;
+
+    min-height: 100vh;
+    box-sizing: border-box;
 }
 
+
+/* LOGIN BOX */
 .student-login .login-box {
-    width: 350px;
+    width: 100%;
+    max-width: 410px;
+
     margin: 100px auto;
     padding: 30px;
-    background-color: #1c3946;
+
+    background-color: #184960;
     border-radius: 10px;
     text-align: center;
+
+    box-sizing: border-box;
 }
 
+
+/* HEADING */
 .student-login h1 {
     color: #37bfec;
 }
 
+
+/* LABEL */
 .student-login label {
     display: block;
     text-align: left;
     margin-top: 20px;
 }
 
+
+/* INPUT */
 .student-login input {
     width: 100%;
     padding: 12px;
     margin-top: 8px;
+
     box-sizing: border-box;
     border: none;
     border-radius: 5px;
 }
 
+
+/* BUTTON */
 .student-login button {
     width: 100%;
     padding: 12px;
     margin-top: 25px;
+
     background-color: #37bfec;
     color: white;
+
     border: none;
     border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-}
-.student-login .or-text {
-    text-align: center;
-    padding-top: 0px;
-    margin: 20px 0;
-    color: white;
-}
 
-.student-login .google-btn {
-    width: 100%;
-    padding: 12px;
-    background: white;
-    color: #333;
-    border: 1px solid #ccc;
-    border-radius: 5px;
     cursor: pointer;
     font-size: 16px;
 }
 
-.student-login .google-btn img {
-    vertical-align: middle;
-    margin-right: 8px;
-}
+
+/* OR TEXT */
 .student-login .or-text {
     display: flex;
     align-items: center;
     justify-content: center;
+
     gap: 10px;
     width: 100%;
+
     margin: 20px 0;
-    margin-bottom: 0px;
+    margin-bottom: 0;
+
     padding: 0;
     color: white;
     text-align: center;
@@ -84,4 +95,68 @@
     flex: 1;
     height: 1px;
     background-color: lightgray;
+}
+
+
+/* GOOGLE BUTTON */
+.student-login .google-btn {
+    width: 100%;
+    padding: 12px;
+
+    background: white;
+    color: #333;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+/* GOOGLE IMAGE */
+.student-login .google-btn img {
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+
+/* TABLET */
+@media screen and (max-width: 768px) {
+
+    .student-login .login-box {
+        margin: 70px auto;
+    }
+
+}
+
+
+/* MOBILE */
+@media screen and (max-width: 480px) {
+
+    .student-login {
+        padding: 15px;
+    }
+
+    .student-login .login-box {
+        width: 100%;
+        max-width: 410px;
+
+        margin: 40px auto;
+        padding: 25px 20px;
+    }
+
+    .student-login h1 {
+        font-size: 26px;
+    }
+
+    .student-login input {
+        font-size: 16px;
+    }
+
+    .student-login button,
+    .student-login .google-btn {
+        font-size: 15px;
+    }
+
 }

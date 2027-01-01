@@ -38,6 +38,7 @@ body {
     object-fit: contain;
     margin-bottom: 12px;
     transform: rotate(3deg);
+    filter: brightness(0) saturate(100%) invert(70%) sepia(70%) saturate(1000%) hue-rotate(350deg);
     
 }
 

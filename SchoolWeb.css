@@ -38,20 +38,21 @@ body {
     width: 250px;
     height: auto;
     display: block;
-    margin: 0 auto 40px;
+    margin: 0 auto 10px;
     transform: rotate(3deg);
+
 }
 
 .home-page .header-section h1 {
     font-size: 80px;
     font-family: Tahoma, sans-serif;
-    margin-bottom: 25px;
+    margin-bottom: 10px;
 }
 
 .home-page .header-section h2 {
     font-size: 32px;
     font-family: 'Times New Roman', serif;
-    margin-bottom: 45px;
+    margin-bottom: 20px ;
 }
 
 
@@ -60,7 +61,7 @@ body {
 .home-page .button-container {
     display: flex;
     justify-content: center;
-    gap: 40px;
+    gap: 15px;
     flex-wrap: wrap;
 }
 
